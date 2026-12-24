@@ -1353,7 +1353,7 @@ function copyCertText() {
     `• Cấp bậc: ${rankTitle} (Chuỗi tinh tấn: ${appState.streakDays} ngày)\n` +
     `• Tiếng mõ đã gõ: ${appState.totalTaps.toLocaleString("vi-VN")} | Nén nhang: ${appState.totalIncense} | Tiếng chuông: ${appState.totalBells}\n` +
     `"Phước đức vun bồi vạn sự hưng • Tâm an vạn sự an"\n` +
-    `👉 Tu tập tại gia: https://123okmen.github.io/chua-online/`;
+    `👉 Tu tập tại gia: ${window.location.origin}${window.location.pathname}`;
 
   if (navigator.clipboard && navigator.clipboard.writeText) {
     navigator.clipboard.writeText(text).then(() => {
